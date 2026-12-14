@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>قهوة وسكر — كافيه في طنطا</title>
+<meta name="description" content="كافيه قهوة وسكر في طنطا: قهوة على مزاجك، فطار، وحلويات بيتي. مفتوح من ٧ الصبح لـ ١٢ بالليل.">
+<meta name="theme-color" content="#2A1D17">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2A1D17;--cream:#F7EFE3;--card:#FFFBF5;--brick:#B4552F;--gold:#C9A227;--line:#E4D6C3;--muted:#7A6A5C}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:"IBM Plex Sans Arabic",system-ui,Tahoma,sans-serif;font-size:17px;line-height:1.75}
+h1,h2,h3,.brand{font-family:"El Messiri","IBM Plex Sans Arabic",serif;margin:0}
+a{color:inherit}
+img,svg{display:block}
+.wrap{max-width:680px;margin:0 auto;padding:0 18px}
+.bar{position:sticky;top:0;z-index:10;background:rgba(247,239,227,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar-in{display:flex;align-items:center;justify-content:space-between;height:62px}
+.brand{font-size:22px;font-weight:700;text-decoration:none;letter-spacing:0}
+.brand span{color:var(--brick)}
+.bar nav{display:flex;gap:16px;font-size:15px}
+.bar nav a{text-decoration:none;color:#5C4B3E;font-weight:500}
+.hero{padding:34px 0 26px;background:radial-gradient(120% 80% at 80% 0%,#FBF4E9 0,rgba(251,244,233,0) 60%)}
+.hero h1{font-size:34px;line-height:1.35;font-weight:700;margin:10px 0 12px}
+.hero h1 em{font-style:normal;color:var(--brick)}
+.hero p{color:#4C3D31;margin:0 0 18px;font-size:17px}
+.chip{display:inline-flex;align-items:center;gap:8px;background:#EFE2CE;color:#5C4331;border-radius:999px;padding:7px 14px;font-size:14px;font-weight:500}
+.dot{width:8px;height:8px;border-radius:50%;background:#2E7D32;box-shadow:0 0 0 4px rgba(46,125,50,.15)}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.btn{display:inline-block;padding:13px 22px;border-radius:14px;text-decoration:none;font-weight:600;font-size:16px}
+.btn-1{background:var(--ink);color:#FBF3E6;box-shadow:0 8px 20px rgba(42,29,23,.2)}
+.btn-2{background:transparent;color:var(--ink);border:1.5px solid #C9B79E}
+section{padding:30px 0 6px}
+.sec-h{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:14px}
+.sec-h h2{font-size:24px}
+.sec-h span{font-size:14px;color:var(--muted)}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:14px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{white-space:nowrap;border:1.5px solid #DCCBB2;background:#FBF4E8;color:#5C4B3E;padding:9px 16px;border-radius:999px;font-size:15px;font-weight:600;font-family:inherit;cursor:pointer}
+.tab.on{background:var(--brick);border-color:var(--brick);color:#FFF8F0}
+.menu{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:8px 18px;box-shadow:0 10px 30px rgba(80,55,30,.06)}
+.item{display:flex;gap:12px;align-items:flex-start;padding:14px 0;border-bottom:1px dashed #E8DAC6}
+.item:last-child{border-bottom:0}
+.item h3{font-size:18px;font-weight:600;font-family:"IBM Plex Sans Arabic",sans-serif}
+.item p{margin:2px 0 0;font-size:14.5px;color:var(--muted);line-height:1.6}
+.price{font-family:"El Messiri",serif;font-size:19px;font-weight:700;color:var(--brick);white-space:nowrap;margin-inline-start:auto}
+.price small{font-size:12px;font-weight:500;color:var(--muted);font-family:"IBM Plex Sans Arabic",sans-serif}
+.info{background:var(--ink);color:#F4E9DA;border-radius:22px;padding:24px 20px;margin:26px 0 0}
+.info h2{font-size:21px;color:#FFF6EA;margin-bottom:10px}
+.info dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 14px;font-size:15.5px}
+.info dt{color:#C7B49B}
+.info dd{margin:0;font-weight:500}
+.info .note{font-size:14px;color:#B7A28A;margin:14px 0 0}
+footer{padding:26px 0 34px;text-align:center;font-size:13.5px;color:var(--muted);line-height:1.9}
+footer a{color:var(--brick);text-decoration:none;font-weight:600}
+@media(min-width:720px){.hero h1{font-size:40px}}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="brand" href="#top">قهوة <span>وسكر</span></a>
+    <nav>
+      <a href="#menu">المنيو</a>
+      <a href="#info">الموقع</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <span class="chip"><i class="dot"></i> فاتح دلوقتي · لحد ١٢ بالليل</span>
+    <h1>قهوة على مزاجك،<br>وفطار <em>يبدأ يومك صح</em>.</h1>
+    <p>بنعمل القهوة حبة حبة، والفطار طازة كل صباح. اقعد براحتك، أو خد طلبك وامشي.</p>
+    <div class="cta">
+      <a class="btn btn-1" href="#menu">شوف المنيو</a>
+      <a class="btn btn-2" href="#info">مكاننا فين</a>
+    </div>
+  </div>
+</div>
+
+<section id="menu">
+  <div class="wrap">
+    <div class="sec-h"><h2>المنيو</h2><span>الأسعار بالجنيه</span></div>
+    <div class="tabs" role="tablist">
+      <button class="tab on" data-t="hot">قهوة ساخنة</button>
+      <button class="tab" data-t="cold">قهوة باردة</button>
+      <button class="tab" data-t="break">فطار</button>
+      <button class="tab" data-t="sweet">حلويات</button>
+    </div>
+
+    <div class="menu" data-p="hot">
+      <div class="item"><div><h3>إسبريسو سنجل</h3><p>شوت مركز من بن الحبة الواحدة</p></div><div class="price">٢٥ <small>ج</small></div></div>
+      <div class="item"><div><h3>إسبريسو دوبل</h3><p>شوتين، طعم أقوى ووش كريمة طبيعي</p></div><div class="price">٣٥ <small>ج</small></div></div>
+      <div class="item"><div><h3>كابتشينو</h3><p>إسبريسو ولبن مبخّر برغوة ناعمة</p></div><div class="price">٤٥ <small>ج</small></div></div>
+      <div class="item"><div><h3>لاتيه</h3><p>لبن أكتر وقهوة أهدى، مع رشة قرفة لو تحب</p></div><div class="price">٤٥ <small>ج</small></div></div>
+      <div class="item"><div><h3>قهوة تركي</h3><p>على الرملة، وسط أو سادة زي ما تحب</p></div><div class="price">٣٠ <small>ج</small></div></div>
+      <div class="item"><div><h3>شاي بالنعناع</h3><p>شاي كشري طازة ونعناع بلدي</p></div><div class="price">٢٠ <small>ج</small></div></div>
+    </div>
+
+    <div class="menu" data-p="cold" hidden>
+      <div class="item"><div><h3>آيس لاتيه</h3><p>قهوة ولبن على تلج، مش حلو أوي</p></div><div class="price">٥٠ <small>ج</small></div></div>
+      <div class="item"><div><h3>كولد برو</h3><p>منقوع ١٨ ساعة، طعم ناعم ومش لاذع</p></div><div class="price">٥٥ <small>ج</small></div></div>
+      <div class="item"><div><h3>فرابتشينو</h3><p>قهوة مخفوقة بالكريمة والشوكولاتة</p></div><div class="price">٦٠ <small>ج</small></div></div>
+      <div class="item"><div><h3>ليمون بالنعناع</h3><p>طازج ومضروب في الطلب</p></div><div class="price">٣٥ <small>ج</small></div></div>
+      <div class="item"><div><h3>مشروب كركديه بارد</h3><p>كركديه بلدي محلى بشويّة عسل</p></div><div class="price">٣٠ <small>ج</small></div></div>
+    </div>
+
+    <div class="menu" data-p="break" hidden>
+      <div class="item"><div><h3>فول وطعمية</h3><p>فول بالزيت الحار وطعمية سخنة وعيش بلدي</p></div><div class="price">٤٥ <small>ج</small></div></div>
+      <div class="item"><div><h3>عجة إسكندراني</h3><p>بيض وجبنة ورومي وطماطم في طاسة</p></div><div class="price">٦٥ <small>ج</small></div></div>
+      <div class="item"><div><h3>ساندوتش جبنة بالزعتر</h3><p>جبنة بيضاء وزعتر بلدي وعيش فينو</p></div><div class="price">٣٥ <small>ج</small></div></div>
+      <div class="item"><div><h3>شكشوكة</h3><p>بيض في صلصة طماطم وفلفل، مع عيش</p></div><div class="price">٥٥ <small>ج</small></div></div>
+      <div class="item"><div><h3>بان كيك بالعسل</h3><p>تلات قطع، عسل نحل وزبدة</p></div><div class="price">٥٥ <small>ج</small></div></div>
+    </div>
+
+    <div class="menu" data-p="sweet" hidden>
+      <div class="item"><div><h3>تشيز كيك</h3><p>قطعة بكراميل أو فراولة</p></div><div class="price">٦٠ <small>ج</small></div></div>
+      <div class="item"><div><h3>كرواسون شوكولاتة</h3><p>مخبوز عندنا الصبح</p></div><div class="price">٤٠ <small>ج</small></div></div>
+      <div class="item"><div><h3>بسبوسة بالقشطة</h3><p>سخنة، عليها شربات خفيف</p></div><div class="price">٤٥ <small>ج</small></div></div>
+      <div class="item"><div><h3>براوني</h3><p>شوكولاتة غامقة وجوز</p></div><div class="price">٥٠ <small>ج</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="info">
+  <div class="wrap">
+    <div class="info">
+      <h2>تعالى اقعد معانا</h2>
+      <dl>
+        <dt>العنوان</dt><dd>شارع البحر، قبل ميدان الساعة، طنطا</dd>
+        <dt>المواعيد</dt><dd>كل يوم من ٧ الصبح لـ ١٢ بالليل</dd>
+        <dt>التليفون</dt><dd>٠٤٠ ٣٣١ ٠٠٠٠</dd>
+        <dt>الطلب</dt><dd>تيك أواي وواتساب، والتوصيل داخل طنطا</dd>
+      </dl>
+      <p class="note">الأرقام والأسعار هنا للعرض فقط لأن دي صفحة نموذج.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">صفحة نموذج من تصميم <a href="/work/">يوسف إبراهيم</a></div>
+</footer>
+
+<script>
+document.querySelectorAll('.tab').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('on')});
+    b.classList.add('on');
+    document.querySelectorAll('.menu').forEach(function(m){m.hidden = (m.dataset.p !== b.dataset.t)});
+  });
+});
+</script>
+</body>
+</html>
